@@ -16,14 +16,14 @@ h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.05;letter-spacing:-.045em;mar
 </head>
 <body>
 <main class="wrap">
-  <div class="topline"><span>Computer Science · Grade 8</span><span class="badge">42 questions · shuffled every round</span></div>
+  <div class="topline"><span>Computer Science · Grade 8</span><span class="badge">84 questions · shuffled every round</span></div>
   <h1>Ready for the <span>MCQ round?</span></h1>
   <p class="intro">Practice the computer science concepts explained in the video. Pick an answer, get feedback straight away, and retry anything you missed.</p>
   <section class="source" aria-label="Source videos"><div><strong>Source videos</strong><small>Original walkthrough plus three additional Grade 8 papers</small></div><div class="sourceLinks"><a href="https://www.youtube.com/watch?v=7eHb4mpvieE" target="_blank" rel="noopener">Video 1 ↗</a> · <a href="https://www.youtube.com/watch?v=rBlxExYhR9U" target="_blank" rel="noopener">Video 2 ↗</a> · <a href="https://www.youtube.com/watch?v=AUOiF4uB8f0" target="_blank" rel="noopener">Video 3 ↗</a> · <a href="https://www.youtube.com/watch?v=kH9gqmxoSGc" target="_blank" rel="noopener">Video 4 ↗</a></div></section>
   <section class="card" aria-live="polite">
     <div id="quizView">
       <div class="meta"><span id="sectionLabel">Paper 1 concepts</span><span id="countLabel">Question 1 of 36</span></div>
-      <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="42" aria-valuenow="0"><i id="progressBar"></i></div>
+      <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="84" aria-valuenow="0"><i id="progressBar"></i></div>
       <div class="qtop"><div class="qnum" id="qnum">01</div><div class="question" id="question" tabindex="-1"></div></div>
       <div class="choices" id="choices" role="group" aria-label="Answer choices"></div>
       <div id="feedback" class="feedback" aria-live="assertive"></div>
@@ -35,7 +35,7 @@ h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.05;letter-spacing:-.045em;mar
       <div class="review" id="review"></div>
     </div>
   </section>
-  <footer>Built from the spoken explanations in the source video. Questions that depended on unreadable diagrams or missing stems are left out. <br><a href="https://www.youtube.com/watch?v=7eHb4mpvieE" target="_blank" rel="noopener">Open the original video</a></footer>
+  <footer>Built from four linked videos. Reworded question stems and different answer choices are kept as separate items; exact repeats are removed. <br><a href="https://www.youtube.com/watch?v=7eHb4mpvieE" target="_blank" rel="noopener">Open the original video</a></footer>
 </main>
 <script>
 const bank=[
@@ -80,11 +80,53 @@ const bank=[
 {p:4,q:'Which computational-thinking step focuses on the main point and filters out irrelevant information?',o:['Abstraction','Pattern recognition','Decomposition','Algorithm design'],a:0,e:'Abstraction keeps the important details and leaves out irrelevant information.'},
 {p:4,q:'In Scratch, Boolean expression blocks have which shape?',o:['Hexagon','Oval','Rectangle','Parallelogram'],a:0,e:'Scratch Boolean blocks use a hexagonal shape and represent true-or-false values.'},
 {p:4,q:'According to the paper discussed in the video, how many STOP statements does an algorithm contain?',o:['One','Two','Five','It has none'],a:0,e:'The lesson’s answer key gives one STOP statement.'},
-{p:4,q:'What is the term for a program stopping after a specified point or condition?',o:['Cloning','Halting','Iteration','Abstraction'],a:1,e:'The video calls the stopping of a program after its execution halting.'}
+{p:4,q:'What is the term for a program stopping after a specified point or condition?',o:['Cloning','Halting','Iteration','Abstraction'],a:1,e:'The video calls the stopping of a program after its execution halting.'},
+{p:4,q:'A term used for a loop within another loop is:',o:['Nested iteration','Nested blocks','Nested if-else','Nested condition'],a:0,e:'This paper calls a loop inside another loop a nested iteration.'},
+{p:4,q:'Instructions written in plain English language to solve a problem are called:',o:['Pseudocode','Flowchart','Program','Abstraction'],a:0,e:'This version of the question identifies pseudocode as plain-English problem instructions.'},
+{p:4,q:'A complex problem requires:',o:['A simple algorithm','Sophisticated algorithms','No algorithms','Basic math'],a:1,e:'The paper selects sophisticated algorithms for complex problems.'},
+{p:4,q:'The process of finding similarities within problems is called:',o:['Decomposition','Pattern recognition','Abstraction','Algorithm design'],a:1,e:'Finding similarities is pattern recognition.'},
+{p:4,q:'Which computational-thinking step analyzes the main point and filters out irrelevant information?',o:['Pattern recognition','Decomposition','Abstraction','Algorithm design'],a:2,e:'Abstraction focuses on the important details and filters out irrelevant information.'},
+{p:4,q:'Breaking down a problem into smaller parts is known as:',o:['Pattern recognition','Abstraction','Algorithm design','Decomposition'],a:3,e:'Breaking a problem into smaller parts is decomposition.'},
+{p:4,q:'The speed and efficiency of an algorithm are measured in terms of time complexity and:',o:['Space complexity','Complexity','Frequency','Velocity'],a:0,e:'The paper pairs time complexity with space complexity.'},
+{p:4,q:'The Scratch language was developed by:',o:['MIT Media Lab','Google LLC','Microsoft','Apple'],a:0,e:'The selected answer is MIT Media Lab.'},
+{p:4,q:'A loop within another loop is a:',o:['Simple loop','Nested loop','Advanced loop','Complex loop'],a:1,e:'A loop placed inside another loop is a nested loop.'},
+{p:4,q:'Which control structure executes code only when its condition is true?',o:['Forever','Repeat forever','Go to','If-then'],a:3,e:'The paper selects If-then for conditional execution.'},
+{p:4,q:'In a program, one construct inside another construct is called:',o:['Program','Algorithm','Pseudocode','Nesting'],a:3,e:'Placing one construct inside another is nesting.'},
+{p:4,q:'A block of code that you may reuse repeatedly is called a:',o:['Function','Loop','Nested loop','None of these'],a:0,e:'Reusable code can be organized as a function.'},
+{p:4,q:'In Scratch, global variables can be used by:',o:['A specific sprite','Three sprites','Multiple sprites','All sprites'],a:3,e:'A global variable is available to all sprites.'},
+{p:4,q:'Programming instructions tell the computer:',o:['How to do','How much to do','What to do','Why to do'],a:2,e:'Instructions tell the computer what to do.'},
+{p:4,q:'In Scratch programming, the symbol used for a Boolean expression is:',o:['Elongated diamond','Elongated circle','Elongated rectangle','Elongated oval'],a:0,e:'The paper marks the elongated diamond shape for a Boolean expression.'},
+{p:4,q:'Select the number of START statements used to initiate an algorithm:',o:['1','2','3','5'],a:0,e:'The video selects one START statement.'},
+{p:4,q:'The key factor in problem solving is:',o:['Conditions','Loops','Variables','Sprites'],a:0,e:'The video identifies conditions as the key factor.'},
+{p:4,q:'The intermediate step a programmer uses during programming is called:',o:['Pseudocode','Source code','Flowchart','Output'],a:0,e:'The video identifies pseudocode as an intermediate planning step.'},
+{p:4,q:'What does cloning a sprite do in programming?',o:['Duplicates the sprite while keeping it autonomous','Deletes the original sprite','Combines two sprites into one','Stops every sprite'],a:0,e:'The explanation says cloning duplicates a sprite and keeps the clone autonomous.'},
+{p:4,q:'An algorithm contains how many STOP statements?',o:['One','Two','Five','None'],a:0,e:'The video gives one STOP statement as the answer.'},
+{p:4,q:'Loops are used to:',o:['Repeat an action','Store a value','Rename a sprite','End a flowchart'],a:0,e:'Loops repeat an action.'},
+{p:4,q:'In Scratch, blocks beginning with “forever” and “repeat” represent:',o:['Loops','Functions','Events','Variables'],a:0,e:'Forever and repeat are loop blocks.'},
+{p:4,q:'Depending on its condition, a loop can execute statements ___ times:',o:['Many','Exactly once','Exactly twice','Never'],a:0,e:'The number of repetitions depends on the condition.'},
+{p:4,q:'Which command is used to store values in a variable?',o:['READ','WRITE','MOVE','REPEAT'],a:0,e:'The video gives READ as the command.'},
+{p:4,q:'Pseudocode should be easy to convert into:',o:['Actual code','A sprite','A flowchart symbol','A sound effect'],a:0,e:'Pseudocode should translate readily into actual code.'},
+{p:4,q:'Which Scratch block category moves an object in a game?',o:['Motion','Looks','Sound','Sensing'],a:0,e:'Motion blocks move objects or sprites.'},
+{p:4,q:'Select the number of steps in the best algorithm:',o:['5','7','9','11'],a:0,e:'The lesson selects five steps.'},
+{p:4,q:'In a loop, the “wait” block creates a delay between:',o:['Repetitions','Variables','Sprites','Flowchart symbols'],a:0,e:'The wait block creates a delay between repetitions.'},
+{p:4,q:'How many Start symbols are in a flowchart?',o:['One','Two','One for each decision','As many as needed'],a:0,e:'The paper specifies one Start symbol.'},
+{p:4,q:'The primary function of an IF condition in programming is:',o:['Condition-based execution','Sprite duplication','Data storage','Sound playback'],a:0,e:'An IF condition controls execution based on whether a condition is true.'},
+{p:4,q:'A tool that represents an algorithm in visual form is called a:',o:['Flowchart','Variable','Function','Loop'],a:0,e:'A flowchart is a visual representation of an algorithm.'},
+{p:4,q:'How can you exit a forever loop in Scratch?',o:['Use an IF block','Add a second forever loop','Rename the sprite','Use a sound block'],a:0,e:'The video suggests using an IF block to control the exit.'},
+{p:4,q:'In a flowchart, input and output instructions are represented by which shape?',o:['Parallelogram','Rectangle','Diamond','Oval'],a:0,e:'The paper uses the parallelogram for input and output.'},
+{p:4,q:'Instructions in simple English used to solve a problem are called:',o:['Pseudocode','Flowchart','Program','Abstraction'],a:0,e:'This wording also identifies pseudocode.'},
+{p:4,q:'Which example demonstrates pattern recognition?',o:['Identifying the same error across multiple test cases','Dividing a problem into smaller parts','Removing irrelevant details','Writing a function once'],a:0,e:'Recognizing the same error in several test cases is the example given.'},
+{p:4,q:'According to the video’s MCQ, which item is not a keyword?',o:['START','READ','IF','REPEAT'],a:0,e:'The video’s answer key selects START.'},
+{p:4,q:'What is a program stopping after a certain execution called?',o:['Halting','Iteration','Cloning','Abstraction'],a:0,e:'The paper names a program stopping after execution as halting.'},
+{p:4,q:'Which command receives user input and stores it in a variable?',o:['READ','PRINT','SET','OUTPUT'],a:0,e:'The source paper uses READ for receiving input into a variable.'},
+{p:4,q:'Which flowchart symbol marks the beginning or ending point?',o:['Oval','Rectangle','Diamond','Parallelogram'],a:0,e:'The oval marks a flowchart’s beginning or ending point.'},
+{p:4,q:'Which flowchart symbol stands for a decision?',o:['Diamond','Oval','Rectangle','Arrow'],a:0,e:'A diamond represents a decision.'},
+{p:4,q:'What does a rectangle indicate in a flowchart?',o:['A process','A decision','Input or output','Start or End'],a:0,e:'A rectangle represents a process.'},
+{p:4,q:'What shape represents an input/output operation in a flowchart?',o:['Parallelogram','Diamond','Oval','Rectangle'],a:0,e:'Input and output use a parallelogram.'}
 ];
 let list=[],index=0,selected=null,correct=0,missed=[];
 const $=id=>document.getElementById(id), letters=['A','B','C','D'];
-function paint(){const item=list[index];selected=null;$('feedback').textContent='';$('feedback').className='feedback';$('sectionLabel').textContent=({1:'Paper 1 concepts',2:'Paper 2 concepts',3:'Paper 3 concepts',4:'Additional video concepts'})[item.p];$('countLabel').textContent=`Question ${index+1} of ${list.length}`;$('qnum').textContent=String(index+1).padStart(2,'0');$('question').textContent=item.q;$('choices').replaceChildren(...item.o.map((txt,i)=>{const b=document.createElement('button');b.type='button';b.className='choice';b.innerHTML=`<span class="letter">${letters[i]}</span><span></span>`;b.lastElementChild.textContent=txt;b.addEventListener('click',()=>choose(i));return b}));$('nextBtn').textContent=index===list.length-1?'See results':'Check answer';$('nextBtn').disabled=true;$('progressBar').style.width=`${index/list.length*100}%`;document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',String(index));}
+function paint(){const item=list[index];selected=null;$('feedback').textContent='';$('feedback').className='feedback';$('sectionLabel').textContent=({1:'Paper 1 concepts',2:'Paper 2 concepts',3:'Paper 3 concepts',4:'Video question variants'})[item.p];$('countLabel').textContent=`Question ${index+1} of ${list.length}`;$('qnum').textContent=String(index+1).padStart(2,'0');$('question').textContent=item.q;$('choices').replaceChildren(...item.o.map((txt,i)=>{const b=document.createElement('button');b.type='button';b.className='choice';b.innerHTML=`<span class="letter">${letters[i]}</span><span></span>`;b.lastElementChild.textContent=txt;b.addEventListener('click',()=>choose(i));return b}));$('nextBtn').textContent=index===list.length-1?'See results':'Check answer';$('nextBtn').disabled=true;$('progressBar').style.width=`${index/list.length*100}%`;document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',String(index));}
 function choose(n){if(selected!==null)return;selected=n;const item=list[index],buttons=[...$('choices').children];buttons.forEach((b,i)=>{b.disabled=true;if(i===item.a)b.classList.add('correct');if(i===n&&n!==item.a)b.classList.add('wrong')});const ok=n===item.a;if(ok)correct++;else missed.push(item);$('feedback').textContent=`${ok?'Correct.':'Not quite.'} ${item.e}`;$('feedback').className=`feedback ${ok?'good':'bad'}`;$('nextBtn').disabled=false;$('progressBar').style.width=`${(index+1)/list.length*100}%`;document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',String(index+1));}
 function finish(){ $('quizView').classList.add('hidden');$('resultView').classList.remove('hidden');$('score').textContent=`${correct}/${list.length}`;const pct=correct/list.length;$('resultTitle').textContent=pct===1?'Perfect score!':pct>=.8?'Great work!':pct>=.55?'Good practice.':'Keep going!';$('resultText').textContent=`You got ${correct} out of ${list.length} correct. ${missed.length?`${missed.length} ${missed.length===1?'question':'questions'} to revisit.`:'You got every question right.'}`;$('retryBtn').classList.toggle('hidden',missed.length===0);$('review').innerHTML='<h3>Review answers</h3>'+list.map((x,i)=>`<details><summary>${i+1}. ${escapeHtml(x.q)}</summary><p><b>Answer:</b> ${escapeHtml(x.o[x.a])}<br>${escapeHtml(x.e)}</p></details>`).join('');}
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
